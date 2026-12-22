@@ -83,7 +83,7 @@ Keras Tuner, SHAP explanations and cloud deployment.
 
 ## 👩‍💻 Author
 **Anitha** |
-[GitHub](https://github.com/Anitha123-allam)
+[GitHub](https://github.com/Anitha123-allam) |
 [Linkedin](https://www.linkedin.com/in/allam-anitha-700637291)
 
 
