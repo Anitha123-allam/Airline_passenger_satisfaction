@@ -1,6 +1,9 @@
 
 # ✈️ Airline Passenger Satisfaction Prediction using ANN
 
+<img width="1280" height="420" alt="image" src="https://github.com/user-attachments/assets/2ee9ccf4-44ac-4fde-909b-acfabbd0f92b" />
+
+
 Predicts whether an airline passenger is **satisfied** or **neutral/dissatisfied**, using an Artificial Neural Network and a Streamlit web app.
 
 ## 📌 Problem Statement
@@ -29,6 +32,9 @@ Python, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow/Keras, Streamlit
 | Recall | 92.7% | **94.1%** |
 | F1 Score | 93.9% | **95.7%** |
 | ROC-AUC | 0.989 | **0.995** |
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b8a943c8-9a77-459a-9f66-f4e4f2e879ef" />
+
 
 Random Forest reached 96.2% validation accuracy, close to the ANN.
 
@@ -84,6 +90,7 @@ Keras Tuner, SHAP explanations and cloud deployment.
 ## 👩‍💻 Author
 **Anitha** |
 [GitHub](https://github.com/Anitha123-allam) |
-[Linkedin](https://www.linkedin.com/in/allam-anitha-700637291)
+[Linkedin](https://www.linkedin.com/in/allam-anitha-700637291) |
+[Deployement Link](https://airlinepassengersatisfaction-d7a7pzmtzazzigzuahappwn.streamlit.app/)
 
 
