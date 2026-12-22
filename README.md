@@ -8,7 +8,6 @@ Airlines want to know which services affect customer satisfaction. This is a **b
 
 ## 📊 Dataset
 Kaggle "Airline Passenger Satisfaction": 103904 training rows and 25976 test rows. It includes passenger details, travel class, flight distance, 14 service ratings and delays.
-Data copy from: https://github.com/BerattCelikk/Airline-Passenger-Satisfaction-Prediction
 
 ## 🛠️ Tools
 Python, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow/Keras, Streamlit
@@ -32,6 +31,34 @@ Python, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow/Keras, Streamlit
 | ROC-AUC | 0.989 | **0.995** |
 
 Random Forest reached 96.2% validation accuracy, close to the ANN.
+
+## 💡 Key Insights (training data)
+- 43.3% of passengers are satisfied.
+- Business class: 69% satisfied, Eco Plus: 25%, Eco: 19%.
+- Business travellers: 58% satisfied, personal travellers: 10%.
+- Loyal customers: 48% satisfied, disloyal customers: 24%.
+- Online boarding, inflight entertainment, seat comfort and on-board service are the ratings most linked to satisfaction.
+
+## 🧠 ANN Architectures
+| Model | Layers (hidden) | Settings |
+|---|---|---|
+| ANN 1 | 16 | ReLU, Adam |
+| ANN 2 | 64, 32 | ReLU, Adam |
+| ANN 3 | 128, 64 | ReLU, Batch Normalization, Dropout 0.3, L2, Adam |
+| ANN 4 | 64, 32 | tanh, RMSprop |
+| ANN 5 | 128, 64, 32 | ReLU, Dropout 0.2, Adam (0.0005), batch 128 |
+
+All use a **sigmoid** output, **binary crossentropy** loss and **Early Stopping**.
+
+## 📖 Metrics Explained
+- **Accuracy:** share of all predictions that are correct.
+- **Precision:** of those predicted satisfied, how many really are.
+- **Recall:** of the really satisfied, how many were found.
+- **F1 Score:** balance of precision and recall.
+- **ROC-AUC:** how well the model separates the two groups.
+
+## 💼 Business Use
+The airline can focus on online boarding, entertainment and seat comfort, and study why Eco and personal travellers are less satisfied. These are links in the data, not proof of cause.
 
 ## 📁 Files
 | File | Use |
