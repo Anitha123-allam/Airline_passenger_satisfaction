@@ -1,5 +1,4 @@
-# Airline Passenger Satisfaction Prediction (ANN)
-Predicts whether a passenger is satisfied. Dataset: Kaggle "Airline Passenger Satisfaction".
+
 # ✈️ Airline Passenger Satisfaction Prediction using ANN
 
 Predicts whether an airline passenger is **satisfied** or **neutral/dissatisfied**, using an Artificial Neural Network and a Streamlit web app.
@@ -9,6 +8,7 @@ Airlines want to know which services affect customer satisfaction. This is a **b
 
 ## 📊 Dataset
 Kaggle "Airline Passenger Satisfaction": 103904 training rows and 25976 test rows. It includes passenger details, travel class, flight distance, 14 service ratings and delays.
+Data copy from: https://github.com/BerattCelikk/Airline-Passenger-Satisfaction-Prediction
 
 ## 🛠️ Tools
 Python, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow/Keras, Streamlit
@@ -56,4 +56,4 @@ Keras Tuner, SHAP explanations and cloud deployment.
 
 ## 👩‍💻 Author
 **Anitha** | [GitHub](https://github.com/Anitha123-allam)
-Data copy from: https://github.com/BerattCelikk/Airline-Passenger-Satisfaction-Prediction
+
